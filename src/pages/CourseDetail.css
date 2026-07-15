@@ -1,0 +1,27 @@
+.course-detail {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.course-detail button {
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.course-detail h1 {
+  margin-bottom: 20px;
+}
+
+.course-detail p {
+  margin: 10px 0;
+}
+
+.course-detail ul {
+  margin-top: 20px;
+}
+
+.course-detail li {
+  margin-bottom: 10px;
+}

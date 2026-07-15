@@ -1,0 +1,12 @@
+.course-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  transition: all .3s ease;
+  box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+.course-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,.15);
+}
